@@ -1,0 +1,71 @@
+{
+  "sheetName": "Firms",
+  "columns": [
+    {
+      "name": "Name",
+      "type": "string",
+      "unique": true,
+      "description": "Primary Key"
+    },
+    {
+      "name": "FirmType",
+      "type": "enum",
+      "description": "Drop-down selection"
+    },
+    {
+      "name": "Stage",
+      "type": "enum",
+      "description": "Drop-down selection"
+    },
+    {
+      "name": "Website",
+      "type": "url"
+    },
+    {
+      "name": "OwnerPrincipal",
+      "type": "string"
+    },
+    {
+      "name": "Source",
+      "type": "string"
+    },
+    {
+      "name": "Category",
+      "type": "enum",
+      "description": "Drop-down selection"
+    },
+    {
+      "name": "Msource",
+      "type": "string"
+    },
+    {
+      "name": "OfficeArea",
+      "type": "string"
+    },
+    {
+      "name": "contactNumber",
+      "type": "number"
+    },
+    {
+      "name": "Address",
+      "type": "string"
+    },
+    {
+      "name": "Note",
+      "type": "string"
+    },
+    {
+      "name": "Zipcode",
+      "type": "number"
+    },
+    {
+      "name": "GoogleLocation",
+      "type": "string",
+      "format": "location"
+    },
+    {
+      "name": "Linkedin",
+      "type": "url"
+    }
+  ]
+}

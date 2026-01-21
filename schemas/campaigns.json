@@ -1,0 +1,19 @@
+{
+    "sheetName": "Campaigns",
+    "columns": [
+        {
+            "name": "CampaignName",
+            "type": "string",
+            "unique": true,
+            "description": "Primary Key"
+        },
+        {
+            "name": "CampaignStartDate",
+            "type": "date"
+        },
+        {
+            "name": "CampaignEndDate",
+            "type": "date"
+        }
+    ]
+}

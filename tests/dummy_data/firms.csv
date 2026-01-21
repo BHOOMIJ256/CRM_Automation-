@@ -1,0 +1,21 @@
+Name,FirmType,Stage,Website,OwnerPrincipal,Source,Category,Msource,OfficeArea,contactNumber,Address,Note,Zipcode,GoogleLocation,Linkedin
+Alpha Corp,LLC,Lead,https://alpha.com,John Doe,Referral,Tech,Event,North,5550101,123 Main St,Key Account,10001,40.71,-74.00,https://linkedin.com/c/alpha
+Beta LLC,LLC,prospect,https://beta.com,Jane Smith,Web,Finance,Web,South,5550102,456 Oak St,,10002,40.72,-74.01,https://linkedin.com/c/beta
+Gamma Inc,Inc,Lead,https://gamma.com,Bob Jones,Cold Call,Retail,Call,East,5550103,789 Pine St,,10003,40.73,-74.02,
+Delta Ltd,Ltd,Client,https://delta.com,Alice Brown,Event,Tech,Event,West,5550104,321 Elm St,High Priority,10004,40.74,-74.03,
+Epsilon Group,Group,Lead,https://epsilon.com,Charlie Davis,Referral,Consulting,Referral,North,5550105,654 Maple St,,10005,40.75,-74.04,
+Zeta Partners,LLC,prospect,https://zeta.com,Diana Evans,Web,Finance,Web,South,5550106,987 Cedar St,,10006,40.76,-74.05,
+Eta Solutions,Inc,Lead,https://eta.com,Evan Foster,Cold Call,Retail,Call,East,5550107,159 Birch St,,10007,40.77,-74.06,
+Theta Systems,Ltd,Client,https://theta.com,Fiona Green,Event,Tech,Event,West,5550108,753 Walnut St,,10008,40.78,-74.07,
+Iota Agency,Agency,Lead,https://iota.com,George Harris,Referral,Consulting,Referral,North,5550109,852 Spruce St,,10009,40.79,-74.08,
+Kappa Co,Co,prospect,https://kappa.com,Hannah white,Web,Finance,Web,South,5550110,951 Ash St,,10010,40.80,-74.09,
+Lambda Ind,Inc,Lead,https://lambda.com,Ian Black,Cold Call,Retail,Call,East,5550111,357 Fir St,,10011,40.81,-74.10,
+Mu Global,Global,Client,https://mu.com,Julia King,Event,Tech,Event,West,5550112,258 Sycamore St,,10012,40.82,-74.11,
+Nu Ventures,Ventures,Lead,https://nu.com,Kevin Lee,Referral,Consulting,Referral,North,5550113,147 Cherry St,,10013,40.83,-74.12,
+Xi Enterprise,Enterprise,prospect,https://xi.com,Laura Miller,Web,Finance,Web,South,5550114,369 Palm St,,10014,40.84,-74.13,
+Omicron Works,Works,Lead,https://omicron.com,Mike Nelson,Cold Call,Retail,Call,East,5550115,741 Poplar St,,10015,40.85,-74.14,
+Pi Dynamics,Dynamics,Client,https://pi.com,Nina Oliver,Event,Tech,Event,West,5550116,852 Cypress St,,10016,40.86,-74.15,
+Rho Innovations,Innovations,Lead,https://rho.com,Oscar Perry,Referral,Consulting,Referral,North,5550117,963 Magnolia St,,10017,40.87,-74.16,
+Sigma Tech,Tech,prospect,https://sigma.com,Paula Quinn,Web,Finance,Web,South,5550118,159 Willow St,,10018,40.88,-74.17,
+Tau Logistics,Logistics,Lead,https://tau.com,Quinn Roberts,Cold Call,Retail,Call,East,5550119,357 Dogwood St,,10019,40.89,-74.18,
+Upsilon Media,Media,Client,https://upsilon.com,Rachel Scott,Event,Tech,Event,West,5550120,753 Redwood St,,10020,40.90,-74.19,

@@ -1,0 +1,41 @@
+{
+  "sheetName": "Interactions",
+  "columns": [
+    {
+      "name": "FirmName",
+      "type": "string",
+      "foreignKey": "Firms.Name"
+    },
+    {
+      "name": "ContactName",
+      "type": "number",
+      "foreignKey": "Contacts.CellPhone",
+      "description": "Stores CellPhone as identifier"
+    },
+    {
+      "name": "CampaignName",
+      "type": "string",
+      "foreignKey": "Campaigns.CampaignName"
+    },
+    {
+      "name": "NextActionDate",
+      "type": "date"
+    },
+    {
+      "name": "NextActionTask",
+      "type": "string"
+    },
+    {
+      "name": "LastActionDate",
+      "type": "date"
+    },
+    {
+      "name": "LastActionTask",
+      "type": "string"
+    },
+    {
+      "name": "Notes",
+      "type": "string"
+    }
+  ]
+}

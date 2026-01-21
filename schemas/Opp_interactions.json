@@ -1,0 +1,39 @@
+{
+    "sheetName": "OpportunityInteractions",
+    "columns": [
+        {
+            "name": "LeadName",
+            "type": "string",
+            "foreignKey": "Opportunities.LeadName"
+        },
+        {
+            "name": "NextActionDate",
+            "type": "date"
+        },
+        {
+            "name": "NextActionTask",
+            "type": "string"
+        },
+        {
+            "name": "LastActionDate",
+            "type": "date"
+        },
+        {
+            "name": "LastActionTask",
+            "type": "string"
+        },
+        {
+            "name": "Notes",
+            "type": "string"
+        },
+        {
+            "name": "DocumentURL",
+            "type": "url"
+        },
+        {
+            "name": "VIEW_ONLY_DATA",
+            "type": "virtual",
+            "description": "Placeholder for dynamic view fields"
+        }
+    ]
+}

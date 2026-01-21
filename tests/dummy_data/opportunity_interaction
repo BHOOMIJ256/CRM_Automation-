@@ -1,0 +1,11 @@
+LeadName,NextActionDate,NextActionTask,LastActionDate,LastActionTask,Notes,DocumentURL,VIEW_ONLY_DATA
+John Doe,2026-02-01,Prepare Contract,2026-01-15,Demo,Client liked the demo,https://docs.google.com/proposal1,
+Jane Smith,2026-02-05,Follow up Email,2026-01-16,Discovery Call,Needs internal approval,https://docs.google.com/specs2,
+Bob Jones,2026-02-10,Send Pricing,2026-01-14,Meeting,Budget constraints discussed,https://docs.google.com/pricing3,
+Alice Brown,,N/A,2026-01-04,Signed Contract,Deal Closed,https://docs.google.com/contract4,
+Charlie Davis,,N/A,2026-01-05,Final Negotiation,Lost to competitor,https://docs.google.com/loss_report5,
+Diana Evans,2026-01-20,Discovery Call,2026-01-06,Intro Call,Rescheduled from last week,,
+Evan Foster,2026-01-25,Tech Review,2026-01-07,Demo,Involving CTO,,
+Fiona Green,2026-01-30,Negotiation,2026-01-08,Proposal Sent,Waiting for legal,,
+George Harris,,N/A,2026-01-09,Signed Contract,Fast cycle,https://docs.google.com/contract9,
+Hannah White,,N/A,2026-01-10,Feedback Call,Not a fit,https://docs.google.com/notes10,

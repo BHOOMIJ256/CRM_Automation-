@@ -1,0 +1,24 @@
+{
+  "sheetName": "Campaign_members",
+  "columns": [
+    {
+      "name": "firmName",
+      "type": "string",
+      "foreignKey": "Firms.Name"
+    },
+    {
+      "name": "contactCellPhone",
+      "type": "number",
+      "foreignKey": "Contacts.CellPhone"
+    },
+    {
+      "name": "campaignName",
+      "type": "string",
+      "foreignKey": "Campaigns.CampaignName"
+    },
+    {
+      "name": "Status",
+      "type": "string"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+EntryDate,LeadName,LeadSource,Stage,firmName,contactCellPhone,campaignName,LeadType,Size,Building,Area,City
+2026-01-01,John Doe,Web,New,Alpha Corp,1001,Winter Outreach,Hot,Large,Main,North,NY
+2026-01-02,Jane Smith,Referral,Working,Beta LLC,1002,Tech Summit Promo,Warm,Medium,Ind,South,NJ
+2026-01-03,Bob Jones,Event,Qualified,Gamma Inc,1003,Spring Cleaning,Cold,Small,Flex,East,PA
+2026-01-04,Alice Brown,Web,Closed Won,Delta Ltd,1004,Summer Sale,Hot,Large,Main,West,CA
+2026-01-05,Charlie Davis,Call,Closed Lost,Epsilon Group,1005,Fall Webinar,Warm,Medium,Ind,North,NY
+2026-01-06,Diana Evans,Referral,New,Zeta Partners,1006,Winter Outreach,Cold,Small,Flex,South,TX
+2026-01-07,Evan Foster,Event,Working,Eta Solutions,1007,Tech Summit Promo,Hot,Large,Main,East,FL
+2026-01-08,Fiona Green,Web,Qualified,Theta Systems,1008,Spring Cleaning,Warm,Medium,Ind,West,WA
+2026-01-09,George Harris,Call,Closed Won,Iota Agency,1009,Summer Sale,Cold,Small,Flex,North,IL
+2026-01-10,Hannah White,Referral,Closed Lost,Kappa Co,1010,Fall Webinar,Hot,Large,Main,South,GA

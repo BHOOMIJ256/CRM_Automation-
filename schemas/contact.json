@@ -1,0 +1,62 @@
+{
+  "sheetName": "Contacts",
+  "columns": [
+    {
+      "name": "CellPhone",
+      "type": "number",
+      "unique": true,
+      "description": "Primary Key"
+    },
+    {
+      "name": "Name",
+      "type": "string"
+    },
+    {
+      "name": "Stage",
+      "type": "enum",
+      "description": "Drop-down selection"
+    },
+    {
+      "name": "MessageName",
+      "type": "string"
+    },
+    {
+      "name": "FirstName",
+      "type": "string"
+    },
+    {
+      "name": "LastName",
+      "type": "string"
+    },
+    {
+      "name": "Firm",
+      "type": "string",
+      "foreignKey": "Firms.Name"
+    },
+    {
+      "name": "Notes",
+      "type": "string"
+    },
+    {
+      "name": "Linkedin",
+      "type": "url"
+    },
+    {
+      "name": "Linkedinstatus",
+      "type": "string"
+    },
+    {
+      "name": "Instagram",
+      "type": "url"
+    },
+    {
+      "name": "Instagramstatus",
+      "type": "string"
+    },
+    {
+      "name": "contactOwner",
+      "type": "email",
+      "description": "Google Workspace User"
+    }
+  ]
+}

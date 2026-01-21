@@ -1,0 +1,57 @@
+{
+    "sheetName": "Opportunities",
+    "columns": [
+        {
+            "name": "EntryDate",
+            "type": "date"
+        },
+        {
+            "name": "LeadName",
+            "type": "string"
+        },
+        {
+            "name": "LeadSource",
+            "type": "string"
+        },
+        {
+            "name": "Stage",
+            "type": "enum",
+            "description": "Drop-down selection"
+        },
+        {
+            "name": "firmName",
+            "type": "string",
+            "foreignKey": "Firms.Name"
+        },
+        {
+            "name": "contactCellPhone",
+            "type": "number",
+            "foreignKey": "Contacts.CellPhone"
+        },
+        {
+            "name": "campaignName",
+            "type": "string",
+            "foreignKey": "Campaigns.CampaignName"
+        },
+        {
+            "name": "LeadType",
+            "type": "string"
+        },
+        {
+            "name": "Size",
+            "type": "string"
+        },
+        {
+            "name": "Building",
+            "type": "string"
+        },
+        {
+            "name": "Area",
+            "type": "string"
+        },
+        {
+            "name": "City",
+            "type": "string"
+        }
+    ]
+}
